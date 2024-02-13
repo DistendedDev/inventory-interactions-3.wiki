@@ -1,4 +1,4 @@
-Welcome to the Inventory Interactions wiki!
+Welcome to the Inventory Interactions wiki! Please note that this wiki contains info about an unreleased version, version 3.1, so some features have not yet been added. 
 
 Inventory Interactions is a mod which adds various right click interactions to the Minecraft inventory. 
 
