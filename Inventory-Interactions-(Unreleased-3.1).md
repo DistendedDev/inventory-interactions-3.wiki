@@ -1,0 +1,10 @@
+Inventory Interactions is a mod which adds various right click interactions to the Minecraft inventory. 
+
+# Features
+- Repairing a tool by right clicking it with a resource
+- Repairing a tool by right clicking it with another tool
+- Renaming an item stack by right clicking it with a name tag
+- Do shapeless crafting by clicking an item with a different one. 
+- Configuration via gamerules
+- Starting from version 3.1, a config file to set default gamerules
+- Starting from version 3.1, datapacks can be used to add custom interactions
