@@ -1,0 +1,1 @@
+Starting from version 3.1, a config can be used to set default gamerules. 
